@@ -1,2 +1,2 @@
 # Welcome to the Panos wiki 
-the development section is for developers, the guides sections is for guidance on how to use Panos.
+Currently the wiki is focused on development since the OS isn't in a usable state (Yet!), until then the wiki is sadly only about development.
